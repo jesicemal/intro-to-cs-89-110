@@ -1,7 +1,7 @@
 ﻿#include <stdlib.h>
 #include <string.h>
 #include <stdio.h>
-//Jesi Cemal U24909403
+//Jesi Cemal 
 
 typedef struct Word {
     char **translations;
