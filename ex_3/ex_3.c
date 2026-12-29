@@ -2,7 +2,7 @@
 #include <math.h>
 
 //Jesi Cemal
-//U24909403
+
 
 void main() {
 	int x;
