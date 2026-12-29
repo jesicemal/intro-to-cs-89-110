@@ -1,0 +1,24 @@
+//
+// Created by jesic on 6.01.2022.
+//
+
+#include <stdio.h>
+#include "sorting.h"
+void quicksort(void* arr, int start, int stop, void(*swap)(void*, int, int), int(*compare)(void*, int, int)) {
+    if (start >= stop - 1) {
+        return;
+    }
+    int pivot = start;
+    int j = start;
+    for (int i = start + 1; i < stop; i++) {
+        if (compare(arr, pivot, i) > 0) {//cmp
+            j++;
+            if (i != j) {
+                swap(arr, i, j);
+            }
+        }
+    }
+    swap(arr, start, j);
+    quicksort(arr, start, j, swap, compare);
+    quicksort(arr, j + 1, stop, swap, compare);
+}
